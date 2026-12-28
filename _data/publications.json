@@ -1,12 +1,40 @@
 [
   {
+    "id": "maro",
+    "title": "MARO: Bounding Heading Drift in Single-Chip Radar Odometry with Indoor Walls",
+    "status": "Preprint",
+    "compact": false,
+    "year": 2026,
+    "hidden": false,
+    "sort_order": 1,
+    "authors": "<strong>Tingwei Chen</strong>, Yunxiao Shi, Pengshuo Li, Yingqi Wang, Min Xu",
+    "arxiv": "2612.39231",
+    "preprint_date": "2026-12-23",
+    "venue": "arXiv",
+    "paper": "https://arxiv.org/abs/2612.39231"
+  },
+  {
+    "id": "redo",
+    "title": "ReDO: Radar Ego-Velocity Estimation by Learning and Refining Doppler Evidence",
+    "status": "Preprint",
+    "compact": false,
+    "year": 2026,
+    "hidden": false,
+    "sort_order": 2,
+    "authors": "<strong>Tingwei Chen</strong>, Yingqi Wang, Min Xu",
+    "arxiv": "2612.39250",
+    "preprint_date": "2026-12-23",
+    "venue": "arXiv",
+    "paper": "https://arxiv.org/abs/2612.39250"
+  },
+  {
     "id": "agent-composition",
     "title": "What Does an Agent Need? Bundle-Aware Agent Resource Composition",
     "status": "Under review",
     "compact": false,
     "year": 2026,
     "hidden": false,
-    "sort_order": 1,
+    "sort_order": 3,
     "authors": "Yunxiao Shi, <strong>Tingwei Chen</strong>, Dannong Xu, Ahad N. Zehmakan, Jialie Shen, Zhendong Chu, Qingsong Wen",
     "arxiv": "2611.22030",
     "preprint_date": "2026-11-17",
@@ -23,7 +51,7 @@
     "compact": false,
     "year": 2026,
     "hidden": false,
-    "sort_order": 2,
+    "sort_order": 4,
     "authors": "<strong>Tingwei Chen<sup>*</sup></strong>, Yunxiao Shi<sup>*</sup>, Zhendong Chu, Zhiying Deng, Min Xu, Qingsong Wen",
     "arxiv": "2611.19967",
     "preprint_date": "2026-11-15",
@@ -40,7 +68,7 @@
     "compact": false,
     "year": 2026,
     "hidden": false,
-    "sort_order": 3,
+    "sort_order": 5,
     "authors": "Yingqi Wang<sup>*</sup>, <strong>Tingwei Chen<sup>*</sup></strong>, Zhongqin Wang, Min Xu",
     "arxiv": "2611.11296",
     "preprint_date": "2026-11-08",
@@ -51,22 +79,17 @@
     "paper": "https://arxiv.org/abs/2611.11296"
   },
   {
-    "id": "maro",
-    "title": "MARO: Bounding Heading Drift in Single-Chip Radar Odometry with Indoor Walls",
-    "status": "Under review",
-    "compact": true,
+    "id": "agent-capability-retrieval",
+    "title": "Adapting Embedding Models for Agent Capability Retrieval",
+    "authors": "<strong>Tingwei Chen</strong>, Yunxiao Shi, Zhengdong Chu, Qingsong Wen, Min Xu",
+    "venue": "AgentSearch Workshop at SIGIR",
     "year": 2026,
     "hidden": false,
-    "sort_order": 4
-  },
-  {
-    "id": "redo",
-    "title": "ReDO: Radar Ego-Velocity Estimation by Learning and Refining Doppler Evidence",
-    "status": "Under review",
-    "compact": true,
-    "year": 2026,
-    "hidden": false,
-    "sort_order": 5
+    "paper": "https://arxiv.org/abs/2607.17347",
+    "status": "Oral presentation",
+    "arxiv": "2607.17347",
+    "preprint_date": "2026-07-19",
+    "sort_order": 6
   },
   {
     "id": "agentselect",
@@ -79,7 +102,20 @@
     "paper": "https://proceedings.mlr.press/v306/shi26ac.html",
     "code": "https://github.com/Ancientshi/AgentSelect",
     "summary": "A unified benchmark for recommending agent configurations from natural-language task descriptions.",
-    "sort_order": 6
+    "sort_order": 7
+  },
+  {
+    "id": "vlm-vla-initialization",
+    "title": "Rethinking VLM Representation for VLA Initialization",
+    "authors": "Weifeng Lin, Siyuan Huang, Hao Li, <strong>Tingwei Chen</strong>, Ruichuan An, Xinyu Wei, Jianbo Liu, Hongsheng Li",
+    "venue": "arXiv",
+    "year": 2026,
+    "hidden": false,
+    "paper": "https://arxiv.org/abs/2605.25802",
+    "status": "Preprint",
+    "arxiv": "2605.25802",
+    "preprint_date": "2026-05-25",
+    "sort_order": 8
   },
   {
     "id": "knn-mmd",
@@ -92,7 +128,7 @@
     "paper": "https://doi.org/10.1109/TMC.2025.3644902",
     "code": "https://github.com/RS2002/KNN-MMD",
     "summary": "Few-shot cross-domain wireless sensing through local distribution alignment.",
-    "sort_order": 7
+    "sort_order": 9
   },
   {
     "id": "energy",
@@ -105,7 +141,7 @@
     "paper": "https://doi.org/10.1109/GCWkshps68340.2025.11590940",
     "code": "https://github.com/RS2002/ARL",
     "summary": "Base-station energy consumption modelling using learned energy fingerprints.",
-    "sort_order": 8
+    "sort_order": 10
   },
   {
     "id": "lofi",
@@ -118,7 +154,7 @@
     "paper": "https://doi.org/10.1109/GCWkshps68340.2025.11590894",
     "code": "https://github.com/RS2002/LoFi",
     "summary": "Vision-aided ground-truth generation for Wi-Fi localization and tracking.",
-    "sort_order": 9
+    "sort_order": 11
   },
   {
     "id": "perceive-anything",
@@ -131,7 +167,18 @@
     "paper": "https://arxiv.org/abs/2506.05302",
     "summary": "Region-level recognition, explanation, captioning, and segmentation in images and videos.",
     "project": "https://perceive-anything.github.io/",
-    "sort_order": 10
+    "sort_order": 12
+  },
+  {
+    "id": "mmd-iccc",
+    "title": "Does MMD Really Align? A Cross Domain Wireless Sensing Method via Local Distribution",
+    "authors": "Zijian Zhao, Zhijie Cai, <strong>Tingwei Chen</strong>, Xiaoyang Li, Hang Li, Qimei Chen, Guangxu Zhu",
+    "venue": "IEEE/CIC ICCC",
+    "year": 2025,
+    "hidden": false,
+    "paper": "https://doi.org/10.1109/ICCC65529.2025.11149311",
+    "note": "Conference version of KNN-MMD.",
+    "sort_order": 13
   },
   {
     "id": "crossfi",
@@ -144,7 +191,7 @@
     "paper": "https://doi.org/10.1109/JIOT.2025.3542850",
     "code": "https://github.com/RS2002/CrossFi",
     "summary": "A Siamese-network framework for Wi-Fi sensing across domains and new classes.",
-    "sort_order": 11
+    "sort_order": 14
   },
   {
     "id": "wifi8",
@@ -157,7 +204,20 @@
     "paper": "https://doi.org/10.1109/MCOM.002.2400059",
     "summary": "Exploring the integration of millimeter-wave technology into next-generation Wi-Fi.",
     "note": "* Equal contribution (co-first authors).",
-    "sort_order": 12
+    "sort_order": 15
+  },
+  {
+    "id": "telecom-rag",
+    "title": "First Token Probability Guided RAG for Telecom Question Answering",
+    "authors": "<strong>Tingwei Chen</strong>, Jiayi Chen, Zijian Zhao, Haolong Chen, Liang Zhang, Guangxu Zhu",
+    "venue": "arXiv",
+    "year": 2025,
+    "hidden": false,
+    "paper": "https://arxiv.org/abs/2501.06468",
+    "status": "Preprint",
+    "arxiv": "2501.06468",
+    "preprint_date": "2025-01-11",
+    "sort_order": 16
   },
   {
     "id": "fall-detection",
@@ -169,7 +229,7 @@
     "figure": "fall-detection",
     "paper": "https://doi.org/10.1016/j.jiixd.2024.04.001",
     "summary": "Contactless fall detection using commodity Wi-Fi channel state information.",
-    "sort_order": 13
+    "sort_order": 17
   },
   {
     "id": "csi-bert",
@@ -182,7 +242,7 @@
     "paper": "https://doi.org/10.1109/INFOCOMWKSHPS61880.2024.10620769",
     "code": "https://github.com/RS2002/CSI-BERT",
     "summary": "Self-supervised recovery of missing CSI samples for wireless sensing.",
-    "sort_order": 14
+    "sort_order": 18
   },
   {
     "id": "linguistic",
@@ -192,7 +252,7 @@
     "year": 2024,
     "hidden": false,
     "figure": "linguistic",
-    "sort_order": 15
+    "sort_order": 19
   },
   {
     "id": "falldewideo",
@@ -205,7 +265,18 @@
     "paper": "https://doi.org/10.1145/3615984.3616501",
     "code": "https://github.com/shawnnn3di/falldewideo",
     "summary": "A multimodal dataset and benchmark for vision-aided Wi-Fi fall detection.",
-    "sort_order": 16
+    "sort_order": 20
+  },
+  {
+    "id": "csi-fall-detection-2023",
+    "title": "Fall detection based on wireless channel state information",
+    "authors": "<strong>Tingwei Chen</strong>, Yang Li, Kaifeng Han, Xiaoyang Li, Hang Li, Guangxu Zhu",
+    "venue": "Information and Communications Technology and Policy",
+    "year": 2023,
+    "hidden": false,
+    "paper": "https://ictp.caict.ac.cn/EN/abstract/abstract1123.shtml",
+    "note": "Chinese-language journal article, 49(9), 67–73.",
+    "sort_order": 21
   },
   {
     "id": "uav",
@@ -217,6 +288,6 @@
     "figure": "uav",
     "paper": "https://doi.org/10.1109/ICCC49849.2020.9238940",
     "summary": "Age-of-information-aware trajectory planning for energy-constrained UAV data collection.",
-    "sort_order": 17
+    "sort_order": 22
   }
 ]
