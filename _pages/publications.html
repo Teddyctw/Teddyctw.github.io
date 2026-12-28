@@ -6,7 +6,7 @@ nav: publications
 description: Publications and research papers by Tingwei Chen.
 ---
 
-<p class="section-intro">Listed from newest to oldest. Each entry includes a concise summary; overview links lead to original public source material.</p>
+<p class="section-intro">Listed from newest to oldest.</p>
 <div class="publication-list">
 {% assign papers = site.data.publications | sort: 'sort_order' %}
 {% for paper in papers %}{% unless paper.hidden %}
@@ -18,16 +18,12 @@ description: Publications and research papers by Tingwei Chen.
   <a class="paper-figure" href="{{ figure_url | relative_url }}" aria-label="View figure for {{ paper.title | escape }}">
     <img src="{{ figure_url | relative_url }}" alt="Overview figure for {{ paper.title | escape }}" loading="lazy" decoding="async">
   </a>
-  {% if paper.figure_credit %}
-    <p class="paper-figure-credit"><a href="{{ paper.figure_source }}">{{ paper.figure_credit | escape }}</a> {% if paper.figure_license %}<a href="{{ paper.figure_license }}">License</a>{% endif %}</p>
-  {% endif %}
   </div>
   {% elsif paper.overview %}
-  <a class="paper-figure paper-text-overview" href="{{ paper.overview_url }}" aria-label="View original source for {{ paper.title | escape }}">
+  <div class="paper-figure paper-text-overview">
     <span class="overview-kicker">Research overview</span>
     <span class="overview-title">{{ paper.overview | escape }}</span>
-    <span class="overview-link">Original source ↗</span>
-  </a>
+  </div>
   {% endif %}
   <div class="paper-details">
     <h2>{% if paper.paper %}<a href="{{ paper.paper }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</h2>
@@ -47,3 +43,13 @@ description: Publications and research papers by Tingwei Chen.
 {% endunless %}{% endfor %}
 </div>
 <a class="all-publications" href="https://scholar.google.com/citations?user=I7WeIdgAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a>
+
+<details class="publication-credits">
+  <summary>Figure credits</summary>
+  <ul>
+    {% for paper in papers %}{% unless paper.hidden %}{% if paper.figure_credit %}
+      <li><a href="{{ paper.figure_source }}">{{ paper.figure_credit | escape }}</a>{% if paper.figure_license %} <a href="{{ paper.figure_license }}">License</a>{% endif %}</li>
+    {% endif %}{% endunless %}{% endfor %}
+  </ul>
+  <p><a href="https://github.com/Teddyctw/Teddyctw.github.io/blob/master/assets/images/publications/SOURCES.md">Complete figure sources and attribution</a></p>
+</details>
