@@ -230,3 +230,10 @@ h3 { margin: 0 0 8px; font-size: 15px; font-weight: 600; letter-spacing: -.15px;
 .research-scenes dt { color: var(--ink); font-size: 12px; font-weight: 650; }
 .research-scenes dd { margin: 3px 0 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
 .research-directions { max-width: 850px; }
+
+/* Text-only source cards are intentionally not substitutes for paper figures. */
+.paper-text-overview { align-items: start; flex-direction: column; gap: 8px; padding: 16px; text-decoration: none; text-align: left; background: #f6fafb; }
+.paper-text-overview .overview-kicker { color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-size: 9px; font-weight: 600; }
+.paper-text-overview .overview-title { color: var(--ink, #20384a); font-size: 15px; font-weight: 600; line-height: 1.35; }
+.paper-text-overview .overview-link { font-size: 11px; margin-top: 4px; }
+.paper-figure-credit { font-size: 10px; color: var(--muted); line-height: 1.45; margin: 4px 0 0; }

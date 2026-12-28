@@ -22,3 +22,16 @@ Publication records are in `_data/publications.json`, in reverse chronological o
 - AgentComposition: Figure 1, https://arxiv.org/abs/2611.22030v1 (p. 4).
 - DetouR: Figure 1, https://arxiv.org/abs/2611.19967v1 (p. 2).
 - Single-Radar / BilatSAR: Figure 1, https://arxiv.org/abs/2611.11296v1 (p. 3). Equal-contribution notes match the public PDFs.
+
+## Overview and summary updates, 2026-12-28
+
+- MARO: public abstract and Figure 1 link, https://arxiv.org/html/2612.39231v1#S1.F1.
+- ReDO: public abstract and Figure 2 link, https://arxiv.org/html/2612.39250v1#S4.F2.
+- Agent capability retrieval: public abstract and Figure 1 link, https://arxiv.org/html/2607.17347v1#S1.F1.
+- VLM/VLA initialization: Figure 1 (study overview), Lin et al., https://arxiv.org/html/2605.25802v1#S1.F1. Original PNG from https://arxiv.org/html/2605.25802v1/framework.png, unchanged, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+- MMD (ICCC): author-maintained repository identifies it as the conference version, https://github.com/RS2002/KNN-MMD.
+- Telecom QA: public abstract and Figure 1 link, https://arxiv.org/html/2501.06468v1#S2.F1.
+- CSI fall detection (2023): official journal abstract, https://ictp.caict.ac.cn/EN/abstract/abstract1123.shtml.
+- Linguistic divergence: workshop status only; no public abstract confirmed.
+
+Text-only overview cards link to original sources where permission to reproduce individual figures has not been established. They are not figures or technical diagrams.

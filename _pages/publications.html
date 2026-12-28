@@ -6,15 +6,27 @@ nav: publications
 description: Publications and research papers by Tingwei Chen.
 ---
 
-<p class="section-intro">Listed from newest to oldest.</p>
+<p class="section-intro">Listed from newest to oldest. Each entry includes a concise summary; overview links lead to original public source material.</p>
 <div class="publication-list">
 {% assign papers = site.data.publications | sort: 'sort_order' %}
 {% for paper in papers %}{% unless paper.hidden %}
-<article class="paper{% if paper.compact %} paper-compact{% elsif paper.figure %} paper-illustrated{% endif %}" id="{{ paper.id }}">
+<article class="paper{% if paper.compact %} paper-compact{% elsif paper.figure or paper.overview %} paper-illustrated{% endif %}" id="{{ paper.id }}">
   {% if paper.figure %}
-  {% assign figure_url = '/assets/images/publications/' | append: paper.figure | append: '.webp' %}
+  {% assign figure_extension = paper.figure_extension | default: 'webp' %}
+  {% assign figure_url = '/assets/images/publications/' | append: paper.figure | append: '.' | append: figure_extension %}
+  <div class="paper-visual">
   <a class="paper-figure" href="{{ figure_url | relative_url }}" aria-label="View figure for {{ paper.title | escape }}">
     <img src="{{ figure_url | relative_url }}" alt="Overview figure for {{ paper.title | escape }}" loading="lazy" decoding="async">
+  </a>
+  {% if paper.figure_credit %}
+    <p class="paper-figure-credit"><a href="{{ paper.figure_source }}">{{ paper.figure_credit | escape }}</a> <a href="{{ paper.figure_license }}">License</a></p>
+  {% endif %}
+  </div>
+  {% elsif paper.overview %}
+  <a class="paper-figure paper-text-overview" href="{{ paper.overview_url }}" aria-label="View original source for {{ paper.title | escape }}">
+    <span class="overview-kicker">Research overview</span>
+    <span class="overview-title">{{ paper.overview | escape }}</span>
+    <span class="overview-link">Original source ↗</span>
   </a>
   {% endif %}
   <div class="paper-details">
