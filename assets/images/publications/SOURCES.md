@@ -35,3 +35,16 @@ Publication records are in `_data/publications.json`, in reverse chronological o
 - Linguistic divergence: workshop status only; no public abstract confirmed.
 
 Text-only overview cards link to original sources where permission to reproduce individual figures has not been established. They are not figures or technical diagrams.
+
+## Author-publication figure crops, 2026-12-28
+
+At the author's request, the following images use only the figure area from public author-uploaded preprints, with the original figure unchanged and source attribution on the publication page. No whole PDF page is republished.
+
+- MARO: Figure 1, PDF page 2, https://arxiv.org/pdf/2612.39231v1.
+- ReDO: Figure 2, PDF page 5, https://arxiv.org/pdf/2612.39250v1.
+- Agent capability retrieval: Figure 1, PDF page 2, https://arxiv.org/pdf/2607.17347v1.
+- Telecom QA: Figure 1, PDF page 3, https://arxiv.org/pdf/2501.06468v1.
+- MMD ICCC: original featured method overview published by first author Zijian Zhao on https://zijianzhao.netlify.app/publication/knn-mmd-conf/ (source image https://zijianzhao.netlify.app/publication/knn-mmd-conf/featured.png). This is an author-provided visual, not asserted to be a specific numbered figure crop.
+- CSI fall detection (2023): retained link to journal source; no copy of the publisher's figure has been added because the journal's current submission process requires copyright transfer, and retained author reuse rights have not been established.
+
+The four arXiv preprints use arXiv's nonexclusive distribution license; no broader Creative Commons license is claimed. Source credit does not imply a general right for others to reuse the graphics.
