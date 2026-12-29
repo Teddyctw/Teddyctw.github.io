@@ -18,10 +18,10 @@ url: "https://teddyctw.github.io"
 baseurl: ""
 email:
 description: >-
-  PhD student at UTS interested in AI-powered mmWave radar for environment
-  perception, human sensing, and embodied perception.
+  PhD student at UTS researching perception for Physical AI, with a focus on
+  mmWave radar, multimodal sensing, physics-grounded 3D perception, and human motion.
 locale: en-US
-subtitle: Radar Perception & Embodied AI
+subtitle: Physical AI & Multimodal Perception
 twitter_username:
 github_username: Teddyctw
 minimal_mistakes_skin: air

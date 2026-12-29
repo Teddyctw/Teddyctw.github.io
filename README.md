@@ -1,6 +1,6 @@
 # Tingwei Chen · Academic homepage
 
-A minimal academic website for radar perception and embodied AI, published at
+A minimal academic website for perception for Physical AI and multimodal sensing, published at
 https://teddyctw.github.io with GitHub Pages and Jekyll.
 
 ## Content

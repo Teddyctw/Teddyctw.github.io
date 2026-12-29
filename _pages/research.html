@@ -4,10 +4,13 @@ permalink: /research/
 title: Research
 nav: research
 wide: true
-description: Research directions in mmWave radar, human sensing, and embodied perception.
+description: Perception for Physical AI, including mmWave radar, physics-grounded spatial perception, human sensing, and embodied intelligence.
 ---
 
-<p class="section-intro">Research directions I am pursuing: sensing environments and people with mmWave radar, towards embodied intelligence.</p>
+<p class="section-intro">My research explores perception for Physical AI: how intelligent
+  systems can understand physical environments and people from incomplete, noisy sensor
+  measurements. The guiding question is how to recover reliable spatial and motion information,
+  recognise uncertainty, and ultimately use that information to decide what to observe next.</p>
 
 <figure class="research-overview">
   {% assign overview_image = '/assets/images/research/radar-research-floorplan.webp' | relative_url %}
@@ -16,7 +19,7 @@ description: Research directions in mmWave radar, human sensing, and embodied pe
   </a>
   <figcaption>
     <div class="research-overview-caption">
-      <span>Research vision · One humanoid, multiple sensing tasks</span>
+      <span>Research vision · Concept illustration of future sensing tasks</span>
       <a href="{{ overview_image }}">View full size <span aria-hidden="true">↗</span></a>
     </div>
     <dl class="research-scenes">
@@ -46,24 +49,30 @@ description: Research directions in mmWave radar, human sensing, and embodied pe
 
 <div class="research-directions">
   <div class="research-item">
-    <h3>Radar-based environment perception</h3>
-    <p>I aim to explore how mmWave radar can capture spatial structure, objects, and scene
-      dynamics, moving from radar measurements to representations that support mapping
-      and semantic understanding of the surrounding environment.</p>
-    <p class="keywords">Spatial understanding <span aria-hidden="true">/</span> Scene representation <span aria-hidden="true">/</span> Radar mapping</p>
+    <h3>Physics-grounded spatial perception</h3>
+    <p>I investigate how mmWave radar measurements can be transformed into reliable
+      spatial and motion representations. My work combines signal models, geometric
+      structure, and learning for 3D near-field imaging, localisation, and radar odometry,
+      with an emphasis on sparse and noisy observations.</p>
+    <p class="keywords">Computational imaging <span aria-hidden="true">/</span> 3D reconstruction <span aria-hidden="true">/</span> Ego-motion &amp; mapping</p>
+    <p class="paper-links"><a href="{{ '/publications/' | relative_url }}#maro">MARO</a><a href="{{ '/publications/' | relative_url }}#redo">ReDO</a><a href="{{ '/publications/' | relative_url }}#single-radar">Bilateral 3D imaging</a></p>
   </div>
   <div class="research-item">
-    <h3>Human sensing &amp; motion understanding</h3>
-    <p>I am interested in learning human presence, motion, pose, and activities from mmWave
-      radar, and understanding how people interact with their surroundings. This direction
-      builds on my earlier work in Wi-Fi sensing and fall detection.</p>
-    <p class="keywords">Human motion <span aria-hidden="true">/</span> Pose estimation <span aria-hidden="true">/</span> Activity recognition</p>
+    <h3>Human-centred multimodal sensing</h3>
+    <p>I am interested in understanding human presence, pose, motion, and activities through
+      wireless sensing and vision, particularly when either modality provides incomplete
+      evidence. This direction builds on my earlier work in Wi-Fi sensing, cross-domain
+      adaptation, and contactless fall detection.</p>
+    <p class="keywords">Human motion <span aria-hidden="true">/</span> Pose estimation <span aria-hidden="true">/</span> Sensor fusion &amp; robustness</p>
+    <p class="paper-links"><a href="{{ '/publications/' | relative_url }}#crossfi">CrossFi</a><a href="{{ '/publications/' | relative_url }}#falldewideo">FallDeWideo</a><a href="{{ '/publications/' | relative_url }}#lofi">LoFi</a></p>
   </div>
   <div class="research-item">
-    <h3>Embodied &amp; multimodal perception</h3>
-    <p>I aim to investigate how radar, vision, and language can work together to give embodied
-      agents an understanding of environments and human behavior, and how these perceptual
-      representations can support navigation and interaction.</p>
-    <p class="keywords">Radar–vision fusion <span aria-hidden="true">/</span> Embodied intelligence <span aria-hidden="true">/</span> Perception for action</p>
+    <h3>Active &amp; embodied perception</h3>
+    <p>My longer-term goal is to connect perception with action: agents that combine radar,
+      vision, and language, reason about what remains uncertain, and select informative
+      viewpoints or sensing actions. I am interested in how these representations can
+      support navigation and interaction in physical environments.</p>
+    <p class="keywords">Active sensing <span aria-hidden="true">/</span> Spatial intelligence <span aria-hidden="true">/</span> Perception for action</p>
+    <p class="paper-links"><a href="{{ '/publications/' | relative_url }}#vlm-vla-initialization">Collaborative work on VLM-to-VLA initialisation</a></p>
   </div>
 </div>
