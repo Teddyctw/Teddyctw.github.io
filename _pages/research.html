@@ -12,43 +12,50 @@ description: Perception for Physical AI, including mmWave radar, physics-grounde
   measurements. The guiding question is how to recover reliable spatial and motion information,
   recognise uncertainty, and ultimately use that information to decide what to observe next.</p>
 
-<figure class="research-overview">
-  {% assign overview_image = '/assets/images/research/radar-research-floorplan.webp' | relative_url %}
-  <a href="{{ overview_image }}" aria-label="Open the full-size radar research illustration">
-    <img src="{{ overview_image }}" width="1944" height="809" alt="Cutaway of a floor showing a humanoid robot monitoring a resting person, avoiding obstacles in smoke, scanning a bunny sculpture, and sensing mixed targets while mapping its route.">
+<figure class="research-overview physical-overview" aria-labelledby="physical-overview-title">
+  <div class="physical-overview-heading">
+    <div>
+      <p class="overview-eyebrow">RESEARCH VISION</p>
+      <h2 id="physical-overview-title">From sensing to understanding to action</h2>
+    </div>
+    <span class="physical-overview-tag">Physical AI</span>
+  </div>
+  {% assign overview_image = '/assets/images/research/physical-ai-overview.webp' | relative_url %}
+  <a href="{{ overview_image }}" aria-label="Open the full-size Physical AI research vision">
+    <img src="{{ overview_image }}" width="1774" height="887"
+      alt="A conceptual indoor laboratory showing a mobile radar platform mapping the environment, multimodal observations of a walking person, and a sensor-equipped robot arm exploring viewpoints of a ceramic object."
+      fetchpriority="high" decoding="async">
   </a>
   <figcaption>
     <div class="research-overview-caption">
-      <span>Research vision · Concept illustration of future sensing tasks</span>
+      <span>Conceptual research illustration · Not an experimental result</span>
       <a href="{{ overview_image }}">View full size <span aria-hidden="true">↗</span></a>
     </div>
-    <dl class="research-scenes">
-      <div>
-        <dt>Vital signs</dt>
-        <dd>Choose a vantage point, then track breathing and heart rate without contact.</dd>
-      </div>
-      <div>
-        <dt>Low visibility</dt>
-        <dd>Scan the room and navigate around obstacles when smoke or darkness limits vision.</dd>
-      </div>
-      <div>
-        <dt>3D imaging</dt>
-        <dd>Move around a bunny sculpture and reconstruct its shape from multiple viewpoints.</dd>
-      </div>
-      <div>
-        <dt>Semantic hall</dt>
-        <dd>Distinguish people, robots, and pets, and explore material cues from radar returns.</dd>
-      </div>
-      <div>
-        <dt>Mapping &amp; odometry</dt>
-        <dd>Map the floor, estimate speed and heading, and find previously observed targets again.</dd>
-      </div>
-    </dl>
+    <div class="physical-overview-tracks">
+      <a class="physical-track" href="#spatial-perception">
+        <span class="track-kicker"><span class="track-number">01</span> SENSE THE WORLD</span>
+        <strong>Physics-grounded spatial perception</strong>
+        <span>Radar measurements, 3D reconstruction, localisation and motion.</span>
+        <span class="track-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="physical-track" href="#human-perception">
+        <span class="track-kicker"><span class="track-number">02</span> UNDERSTAND PEOPLE</span>
+        <strong>Human-centred multimodal sensing</strong>
+        <span>Wireless and visual evidence for pose, motion and human activities.</span>
+        <span class="track-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="physical-track" href="#embodied-perception">
+        <span class="track-kicker"><span class="track-number">03</span> OBSERVE ACTIVELY</span>
+        <strong>Active &amp; embodied perception</strong>
+        <span>Uncertainty-aware representations and informative viewpoints.</span>
+        <span class="track-arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
   </figcaption>
 </figure>
 
 <div class="research-directions">
-  <div class="research-item">
+  <div class="research-item" id="spatial-perception">
     <h3>Physics-grounded spatial perception</h3>
     <p>I investigate how mmWave radar measurements can be transformed into reliable
       spatial and motion representations. My work combines signal models, geometric
@@ -57,7 +64,7 @@ description: Perception for Physical AI, including mmWave radar, physics-grounde
     <p class="keywords">Computational imaging <span aria-hidden="true">/</span> 3D reconstruction <span aria-hidden="true">/</span> Ego-motion &amp; mapping</p>
     <p class="paper-links"><a href="{{ '/publications/' | relative_url }}#maro">MARO</a><a href="{{ '/publications/' | relative_url }}#redo">ReDO</a><a href="{{ '/publications/' | relative_url }}#single-radar">Bilateral 3D imaging</a></p>
   </div>
-  <div class="research-item">
+  <div class="research-item" id="human-perception">
     <h3>Human-centred multimodal sensing</h3>
     <p>I am interested in understanding human presence, pose, motion, and activities through
       wireless sensing and vision, particularly when either modality provides incomplete
@@ -66,7 +73,7 @@ description: Perception for Physical AI, including mmWave radar, physics-grounde
     <p class="keywords">Human motion <span aria-hidden="true">/</span> Pose estimation <span aria-hidden="true">/</span> Sensor fusion &amp; robustness</p>
     <p class="paper-links"><a href="{{ '/publications/' | relative_url }}#crossfi">CrossFi</a><a href="{{ '/publications/' | relative_url }}#falldewideo">FallDeWideo</a><a href="{{ '/publications/' | relative_url }}#lofi">LoFi</a></p>
   </div>
-  <div class="research-item">
+  <div class="research-item" id="embodied-perception">
     <h3>Active &amp; embodied perception</h3>
     <p>My longer-term goal is to connect perception with action: agents that combine radar,
       vision, and language, reason about what remains uncertain, and select informative
