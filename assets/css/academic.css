@@ -236,8 +236,8 @@ h3 { margin: 0 0 8px; font-size: 15px; font-weight: 600; letter-spacing: -.15px;
 .physical-overview-heading h2 { margin: 0; font-size: clamp(20px, 3vw, 27px); line-height: 1.25; letter-spacing: -.55px; }
 .physical-overview-tag { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; color: #305d73; border: 1px solid #d6e4ea; border-radius: 999px; background: #f3f8fa; font-size: 10px; font-weight: 650; white-space: nowrap; }
 .physical-overview-tag::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #25aec3; }
-.physical-overview > a { overflow: hidden; border-radius: 13px; box-shadow: 0 12px 33px rgba(15, 36, 56, .12); }
-.physical-overview img { border: 0; border-radius: 13px; background: #142637; }
+.physical-overview > a { overflow: hidden; border-radius: 10px; box-shadow: 0 3px 15px rgba(30, 55, 82, .045); }
+.physical-overview img { border: 0; border-radius: 10px; background: #fcfdff; }
 .physical-overview .research-overview-caption { margin-top: 12px; font-size: 11px; }
 .physical-overview-tracks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 19px; }
 .physical-track { position: relative; min-width: 0; display: flex; flex-direction: column; gap: 8px; padding: 17px 26px 17px 16px; border: 1px solid #e2e9ec; border-radius: 9px; background: linear-gradient(155deg, #fff 25%, #f4f9fb); color: #273b4e; text-decoration: none; }
