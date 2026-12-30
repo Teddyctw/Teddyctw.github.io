@@ -12,6 +12,35 @@ description: Perception for Physical AI, including mmWave radar, physics-grounde
   measurements. The guiding question is how to recover reliable spatial and motion information,
   recognise uncertainty, and ultimately use that information to decide what to observe next.</p>
 
+<figure class="research-overview physical-overview" aria-labelledby="concept-overview-title">
+  <div class="physical-overview-heading">
+    <div>
+      <p class="overview-eyebrow">PHYSICAL AI IN CONTEXT</p>
+      <h2 id="concept-overview-title">Perceiving the physical world</h2>
+    </div>
+    <span class="physical-overview-tag">Research concept</span>
+  </div>
+  {% assign concept_image = '/assets/images/research/radar-research-floorplan-enhanced.webp' | relative_url %}
+  <a href="{{ concept_image }}" aria-label="Open the full-size indoor sensing concept illustration">
+    <img src="{{ concept_image }}" width="1942" height="809"
+      alt="Cutaway indoor floor plan illustrating friendly research robots observing human motion and vital signs, mapping room geometry, reconstructing an object from multiple viewpoints, combining visual and radio-frequency sensing, and exploring a corridor."
+      fetchpriority="high" decoding="async">
+  </a>
+  <figcaption>
+    <div class="research-overview-caption">
+      <span>Concept illustration · Envisioned civilian indoor sensing scenarios, not measured results</span>
+      <a href="{{ concept_image }}">View full size <span aria-hidden="true">↗</span></a>
+    </div>
+    <dl class="research-scenes">
+      <div><dt>Human sensing</dt><dd>Contactless physiological and motion observations.</dd></div>
+      <div><dt>Spatial perception</dt><dd>Geometry from sparse and incomplete measurements.</dd></div>
+      <div><dt>Multi-view imaging</dt><dd>Complementary observations of object structure.</dd></div>
+      <div><dt>Multimodal perception</dt><dd>Complementary radio-frequency and visual evidence.</dd></div>
+      <div><dt>Active exploration</dt><dd>Mapping and informative sensing actions.</dd></div>
+    </dl>
+  </figcaption>
+</figure>
+
 <figure class="research-overview physical-overview" aria-labelledby="physical-overview-title">
   <div class="physical-overview-heading">
     <div>
@@ -24,7 +53,7 @@ description: Perception for Physical AI, including mmWave radar, physics-grounde
   <a href="{{ overview_image }}" aria-label="Open the full-size Physical AI research vision">
     <img src="{{ overview_image }}" width="1520" height="690"
       alt="An academic schematic: wireless and visual observations support physics-grounded spatial perception and human-centred sensing, with an active-perception feedback loop as a longer-term research direction."
-      fetchpriority="high" decoding="async">
+      loading="lazy" decoding="async">
   </a>
   <figcaption>
     <div class="research-overview-caption">
